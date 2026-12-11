@@ -4,7 +4,7 @@
 
 [中文使用说明](README_zh.md) · [Data format](docs/DATA_FORMAT.md) · [Reproduction scope](docs/REPRODUCTION_SCOPE.md) · [Licensing status](LICENSE_STATUS.md)
 
-This package accompanies *DA-CFP: Delay-Aware Channel-Axis Fusion for Multimodal Vessel Trajectory Forecasting*. Publication and repository identifiers will be added by the authors when available. It does not redistribute the manuscript, raw video, third-party datasets or third-party baseline implementations.
+This package accompanies *DA-CFP: Direction-Axis Fusion of Aging AIS Reports and Continuous Video for Vessel Trajectory Prediction in Bridge Waterways*, submitted to IEEE Transactions on Intelligent Transportation Systems. The repository is https://github.com/1932576475/DA-CFP-reproducibility; the archival DOI is assigned on the first tagged release and recorded in [docs/CITATION.md](docs/CITATION.md). The package does not redistribute the manuscript, raw video, third-party datasets or third-party baseline implementations.
 
 ## What is included
 
