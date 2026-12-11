@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+outputs/*
+!outputs/.gitkeep
+.env
+.env.*
+PRIVATE_BUILD_AUDIT/
+*.mp4
+*.avi
+*.docx
+*.zip

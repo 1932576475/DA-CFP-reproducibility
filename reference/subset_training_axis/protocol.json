@@ -1,0 +1,27 @@
+{
+  "scope": "Released-subset training demonstration, not the full-data archived checkpoint or paper mean/std",
+  "gate": "axis",
+  "seed": 3,
+  "epochs": 150,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "batch_size": 32,
+  "gradient_clip": 1.0,
+  "selection": "Inner validation: equally weighted cutoff-wise ship-macro ADE, checked every 5 epochs; run all epochs",
+  "best_epoch": 40,
+  "best_validation_ADE": 14.977161980337565,
+  "loss_scale_m": [
+    4.7708420753479,
+    10.749841690063477
+  ],
+  "lambda_cross": 1.0,
+  "loss_regularizers": false,
+  "train_vessels": 4,
+  "validation_vessels": 2,
+  "test_vessels": 2,
+  "device": "cpu",
+  "torch": "2.3.1+cu121",
+  "python": "3.12.13",
+  "elapsed_s": 19.186569400015287
+}

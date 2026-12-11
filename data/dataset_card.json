@@ -1,0 +1,133 @@
+{
+  "vessels": 8,
+  "samples": 117,
+  "decisions": 24,
+  "cutoffs_s": [
+    0,
+    10,
+    30,
+    60,
+    120,
+    240
+  ],
+  "future_query_s": "10 < h <= 180; actual irregular recorded AIS report times, not an interpolated grid",
+  "roles": {
+    "test": {
+      "vessels": 2,
+      "decisions": 5,
+      "samples": 26
+    },
+    "train": {
+      "vessels": 4,
+      "decisions": 12,
+      "samples": 57
+    },
+    "validation": {
+      "vessels": 2,
+      "decisions": 7,
+      "samples": 34
+    }
+  },
+  "schema": {
+    "xa": {
+      "shape": [
+        117,
+        16,
+        9
+      ],
+      "dtype": "float32"
+    },
+    "ma": {
+      "shape": [
+        117,
+        16
+      ],
+      "dtype": "bool"
+    },
+    "ta": {
+      "shape": [
+        117,
+        16
+      ],
+      "dtype": "float64"
+    },
+    "xv": {
+      "shape": [
+        117,
+        100,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "mv": {
+      "shape": [
+        117,
+        100
+      ],
+      "dtype": "bool"
+    },
+    "delta": {
+      "shape": [
+        117,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "h": {
+      "shape": [
+        117,
+        36
+      ],
+      "dtype": "float64"
+    },
+    "valid": {
+      "shape": [
+        117,
+        36
+      ],
+      "dtype": "bool"
+    },
+    "ba": {
+      "shape": [
+        117,
+        36,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bv": {
+      "shape": [
+        117,
+        36,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "y": {
+      "shape": [
+        117,
+        36,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "rot": {
+      "shape": [
+        117,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "east_scale": {
+      "shape": [
+        117
+      ],
+      "dtype": "float32"
+    }
+  },
+  "selection": "Two smallest vessel identifiers with all six available cutoffs per original fold; selected without inspecting performance",
+  "identity": "Public vessel/decision/sample identifiers replaced; no original MMSI, absolute GNSS origins, absolute timestamps, raw videos or private identity mapping included. Relative motion features retain physical trajectory information.",
+  "scope": "Small partial feature-level release; not full-dataset or five-seed/four-fold table reproduction",
+  "model": "R+B+axis-specific G; lambda_perp=1; ordinary fixed kernels; no optional L regularizers; shared-gate control matches the archived implementation"
+}

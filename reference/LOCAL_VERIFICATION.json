@@ -1,0 +1,98 @@
+{
+  "scope": "Two archived neural checkpoints, seed 3 / outer fold 1, two public held-out vessels; not paper aggregate metrics",
+  "reference_environment": {
+    "status": "PASS",
+    "torch_version": "2.3.1+cu121",
+    "device": "cpu",
+    "checks": {
+      "DA-CFP": {
+        "max_abs_archived_metric_difference_m": 2.1836547858811173e-06,
+        "tolerance_m": 0.001,
+        "sequences": 26
+      },
+      "Shared-Gate": {
+        "max_abs_archived_metric_difference_m": 2.303344725618217e-06,
+        "tolerance_m": 0.001,
+        "sequences": 26
+      }
+    }
+  },
+  "additional_cpu_environment": {
+    "status": "PASS",
+    "torch_version": "2.5.0+cpu",
+    "device": "cpu",
+    "checks": {
+      "DA-CFP": {
+        "max_abs_archived_metric_difference_m": 1.625976565833298e-06,
+        "tolerance_m": 0.001,
+        "sequences": 26
+      },
+      "Shared-Gate": {
+        "max_abs_archived_metric_difference_m": 1.2329101579666712e-06,
+        "tolerance_m": 0.001,
+        "sequences": 26
+      }
+    }
+  },
+  "unit_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "training_demonstrations": {
+    "axis": {
+      "scope": "Released-subset training demonstration, not the full-data archived checkpoint or paper mean/std",
+      "gate": "axis",
+      "seed": 3,
+      "epochs": 150,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "batch_size": 32,
+      "gradient_clip": 1.0,
+      "selection": "Inner validation: equally weighted cutoff-wise ship-macro ADE, checked every 5 epochs; run all epochs",
+      "best_epoch": 40,
+      "best_validation_ADE": 14.977161980337565,
+      "loss_scale_m": [
+        4.7708420753479,
+        10.749841690063477
+      ],
+      "lambda_cross": 1.0,
+      "loss_regularizers": false,
+      "train_vessels": 4,
+      "validation_vessels": 2,
+      "test_vessels": 2,
+      "device": "cpu",
+      "torch": "2.3.1+cu121",
+      "python": "3.12.13",
+      "elapsed_s": 19.186569400015287
+    },
+    "shared": {
+      "scope": "Released-subset training demonstration, not the full-data archived checkpoint or paper mean/std",
+      "gate": "shared",
+      "seed": 3,
+      "epochs": 150,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "batch_size": 32,
+      "gradient_clip": 1.0,
+      "selection": "Inner validation: equally weighted cutoff-wise ship-macro ADE, checked every 5 epochs; run all epochs",
+      "best_epoch": 25,
+      "best_validation_ADE": 27.100566395454933,
+      "loss_scale_m": [
+        4.7708420753479,
+        10.749841690063477
+      ],
+      "lambda_cross": 1.0,
+      "loss_regularizers": false,
+      "train_vessels": 4,
+      "validation_vessels": 2,
+      "test_vessels": 2,
+      "device": "cpu",
+      "torch": "2.3.1+cu121",
+      "python": "3.12.13",
+      "elapsed_s": 7.657803599984618
+    }
+  },
+  "data_integrity": "Original manuscript, model checkpoints, archived reports and input sources unchanged; paths and identity maps remain private."
+}
